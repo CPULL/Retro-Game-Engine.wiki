@@ -18,7 +18,8 @@ No actual machine is emulated, the machine is a never existed one.
 * 4 channels for sounds and music. Ability to play a mod without requiring low level code.
 
 ## Programming language
-<https://github.com/CPULL/Retro-Game-Engine/wiki/Programming-Language>
+[Go to Programming language](Wiki Programming-Language)
+[Go to Programming language](Wiki Programming Language)
 
 ## Special features
 (FXIME go to section)
