@@ -40,7 +40,7 @@ The final type is calculated by the operations. E.g. adding two `int` will produ
 Supported operators are:
 * **+** add
 * **-** subtract
-* ***** multiply
+* * multiply
 * **/** divide
 * **%** modulo
 * **&** and
