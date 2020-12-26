@@ -1,4 +1,4 @@
-# Retro-Game-Engine wiki documentation
+# Retro-Game-Engine ![Logo](https://github.com/CPULL/Retro-Game-Engine/raw/main/Assets/Graphic/RGE%20logo.png?raw=true) wiki documentation
 
 ## What is the RetroGameEngine?
 The **Retro Game Engine** (_**RGE**_) is a small Unity program used to emulate a non-existing old computer.
