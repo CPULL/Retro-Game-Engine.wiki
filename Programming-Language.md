@@ -38,17 +38,17 @@ Any combination of literal values and variables and memory.
 The final type is calculated by the operations. E.g. adding two `int` will produce an `int` adding an `int` and `float` will result as a `float`
 
 Supported operators are:
-* **+** add
-* **-** subtract
-* **\*** multiply
-* **/** divide
-* **%** modulo
-* **&** and
-* **|** or
-* **^** xor
+* ** + ** add
+* ** - ** subtract
+* ** \ *** multiply
+* ** / ** divide
+* ** % ** modulo
+* ** & ** and
+* ** | ** or
+* ** ^ ** xor
 
 
-## assignments
+## Assignments
 
 ## if (expression)  { code }
 
