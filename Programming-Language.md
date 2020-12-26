@@ -47,6 +47,18 @@ Supported operators are:
 * **|** or
 * **^** xor
 
+## Casting
+An expression can be casted to a different native format by adding the `_i`, `_b`, `_f`, `_s` statements just after the expression.
+
+`12.75_i` will be transformed to the integer `12`
+`12.75_s` will be transformed to the string `"12.75"`
+
+Cast will always work, no errors or exceptions will be raised.
+
+* `_i` cast expression to int
+* `_b` cast expression to byte (cast first to int and then get only the least significant byte)
+* `_f` cast expression to float 
+* `_s` cast expression to string
 
 ## Assignments
 
