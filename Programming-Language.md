@@ -50,8 +50,7 @@ Supported operators are:
 ## Casting
 An expression can be casted to a different native format by adding the `_i`, `_b`, `_f`, `_s` statements just after the expression.
 
-`12.75_i` will be transformed to the integer `12`
-`12.75_s` will be transformed to the string `"12.75"`
+`12.75_i` will be transformed to the integer `12` and `12.75_s` will be transformed to the string `"12.75"`
 
 Cast will always work, no errors or exceptions will be raised.
 
