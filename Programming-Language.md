@@ -3,10 +3,12 @@ The _native_ language for the **RGE** is a custom language similar to **C** with
 
 It is a simplified language, and it is executed in the main cycles of the engine (`Start` and `Update`)
 
-Language is **NOT** case-sensitive.
+Language is **NOT** case-sensitive and can have only a single statement per line.
+
+There is no _end of statement_ symbol like C, C++, C#, Java, etc.
 
 
-## Statememnts
+## Statements
 
 ### Native values
 * int
@@ -67,3 +69,8 @@ Cast will always work, no errors or exceptions will be raised.
 
 ## while (expression)  { code }
 
+## write
+`write(string, xpos, ypos, color)`
+`write(string, xpos, ypos, color, backgroundColor)`
+Write is used to write some text on the screen. Only a small subset of ASCII characters are supported.
+If the background color is not specified, only foreground pixels will be rendered.
