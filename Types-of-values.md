@@ -1,1 +1,1 @@
-REG, MEM, int, float, string, color
+REG, MEM, int, float, string, color, hex
