@@ -10,10 +10,10 @@ Another special format is the `color` that is written as a `c` and 3 or 4 number
 A variable can keep any of these values, the variables are soft-typed like Javascript.
 
 A value in a variable or an expression can also be "casted".\
-* _\<expression\>_<_b> will transform the expression to an int and will return only the less significant byte.
-* _\<expression\>_<_i> will transform the value to an int. In case the expression was a string, the string will be parsed as int.
-* _\<expression\>_<_f> will transform the expression to a float
-* _\<expression\>_<_s> will transform the expression to a string
+* _\<expression\>_ <_b> will transform the expression to an int and will return only the less significant byte.
+* _\<expression\>_ <_i> will transform the value to an int. In case the expression was a string, the string will be parsed as int.
+* _\<expression\>_ <_f> will transform the expression to a float
+* _\<expression\>_ <_s> will transform the expression to a string
 
 It is possible to access the memory (Ram and Rom) using the format: `[adderss]`\
 The result is the value contained in memory at the specified address.\
