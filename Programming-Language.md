@@ -16,6 +16,12 @@ There is no _end of statement_ symbol like C, C++, C#, Java, etc.
 * string
 * `null`
 
+## Comments
+C-style single line and multi-line comments are supported
+`// single line comment`
+`/* multi  
+line comment */`
+
 ## Variables
 Any sequence of letters and numbers up to 16 characters. It has to start with a letter.
 
