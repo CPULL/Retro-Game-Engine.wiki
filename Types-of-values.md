@@ -24,11 +24,11 @@ For example: `sprite 1, SpriteDef:` is using the label `SpriteDef:` and defines 
 
 The values from the memory are accessed by default as bytes.\
 You can access them as int, float, and strings. To do so use the following notation:
-* '['_<address>_'@]' to access it as int
-* '['_<address>_'@b]' to access it as byte
-* '['_<address>_'@i]' to access it as int (same as just using `@`)
-* '['_<address>_'@f]' to access it as float
-* '['_<address>_'@s]' to access it as string
+* `[`_\<address\>_`@]` to access it as int
+* `[`_\<address\>_`@b]` to access it as byte
+* `[`_\<address\>_`@i]` to access it as int (same as just using `@`)
+* `[`_\<address\>_`@f]` to access it as float
+* `[`_\<address\>_`@s]` to access it as string
 
 Be aware that if you assign a string to the memory, the first 2 bytes of the value will contain the length of the string. Converting a memory address to a string will work only if the first two bytes contain the length of the expected string.\
 Example:\
