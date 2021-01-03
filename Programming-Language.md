@@ -11,9 +11,9 @@ There is no _end of statement_ symbol like C, C++, C#, Java, etc.
 ## Statements
 
 ## Comments
-C-style single line and multi-line comments are supported
+C-style single line and multi-line comments are supported:\
 `// single line comment`\
-`/* multi``
+`/* multi`\
 `line comment */`
 
 ### Native values
