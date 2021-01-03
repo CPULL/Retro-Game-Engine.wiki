@@ -21,7 +21,7 @@ No actual machine is emulated, the machine is a never existed one.
 [Go to Programming language](https://github.com/CPULL/Retro-Game-Engine/wiki/Programming-Language "Programming Language Specification")
 
 ## How to use
-(FXIME go to section)
+[Go to How to use RGE](https://github.com/CPULL/Retro-Game-Engine/wiki/How-to-use-the-RGE "How to use RGE")
 
 ## Example programs
 (FXIME go to section)
