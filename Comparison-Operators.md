@@ -1,0 +1,6 @@
+  COMPeq,
+  COMPne,
+  COMPlt,
+  COMPle,
+  COMPgt,
+  COMPge,
