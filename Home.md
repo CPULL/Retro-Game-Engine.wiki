@@ -12,15 +12,15 @@ No actual machine is emulated, the machine is a never existed one.
 * No limit on ROM size.
 * Screen size from 256x160 to 320x180 pixels.
 * Up to 16 sprites, up to 32x32 pixels each.
-* X and Y flipping of sprites.
-* Tile maps with hardware scrolling. Up to 16Kb maps of any vertical and horizontal size, with up to 256 tiles from 8x8 to 32x32.
-* Up to 4 tilemaps.
-* 4 channels for sounds and music. Ability to play a mod without requiring low level code.
+* Sprites can be rotated 90, 180, 270 degrees and be flipped.
+* Tile maps with hardware scrolling. Up to 16Kb maps of any vertical and horizontal size, with up to 256 tiles from 8x8 to 32x32. (Not yet implemented)
+* Up to 4 tilemaps. (Not yet implemented)
+* 4 channels for sounds and music. Ability to play a mod without requiring low level code. (Not yet implemented)
 
 ## Programming language
 [Go to Programming language](https://github.com/CPULL/Retro-Game-Engine/wiki/Programming-Language "Programming Language Specification")
 
-## Special features
+## How to use
 (FXIME go to section)
 
 ## Example programs
