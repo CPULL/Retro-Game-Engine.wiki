@@ -9,3 +9,7 @@
   OPxor,
   OPlsh,
   OPrsh,
+
+  UOneg,
+  UOinv,
+  UOsub,
