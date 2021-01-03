@@ -21,12 +21,7 @@ This page lists all the possible statements for the language.
 * Box
 * Circle
 * Frame
-
-
-  DTIME,
-  LEN,
-  PLEN,
-  KEY,
-  KEYx,
-  KEYy,
-  NOP,
+* DeltaTime (expression)
+* Len (expression)
+* PLen (expression)
+* Key, KeyX, KeyY (Input system)
