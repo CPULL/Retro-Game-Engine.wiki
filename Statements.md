@@ -1,4 +1,5 @@
-This page lists all the possible statements for the language.
+This page lists all the possible statements for the language.\
+The language is not case and space sensitive, so the statements `Clr(0)`, `CLR( 0 )`, and `clr   (0)` are all the same.
 
 ## Assignment, composed assignments
 ## If Else
@@ -7,6 +8,8 @@ This page lists all the possible statements for the language.
 ## Expression Operators
 ## Conditional Operators
 ## Clr
+`Clr` clears the screen. The screen is not automatically cleaned each frame.\
+`Clr(color)` cleans the screen with the specified color, it does not affect sprites or tiles.
 
 ## Write
 `Write` is used to write some text on the screen.\
