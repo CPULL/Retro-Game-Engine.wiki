@@ -13,3 +13,13 @@ By selecting **Development** a tool to edit and create some items will appear. (
 ---
 
 After the cartridge is loaded it will be run immediately. (At the moment there is no way to stop the RGE, you have to exit the application)
+
+
+---
+
+You can specify a command line argument to a shortcut of the application:
+* -play ⇒ Starts the arcade directly loading the `game.cartridge` file.
+* -sel ⇒ Starts the Arcade+ and let you select the cartridge to play.
+* -dev ⇒ Starts directly the development tools
+
+If no command line arguments are specified, the standard loaded screen will be shown.
