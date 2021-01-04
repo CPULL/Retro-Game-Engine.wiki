@@ -28,15 +28,15 @@ Writes the parameter `txt` on the screen at position `(x, y)` with the specified
 
 ## Sprite
 defines a sprite (see [Sprite](https://github.com/CPULL/Retro-Game-Engine/wiki/Sprites#sprite))
-## Spen
+## Spen (see [Sprite](https://github.com/CPULL/Retro-Game-Engine/wiki/Sprites#spen))
 enable/disable sprites
-## SPos
+## SPos (see [Sprite](https://github.com/CPULL/Retro-Game-Engine/wiki/Sprites#spos))
 set sprite position
-## SRot
+## SRot (see [Sprite](https://github.com/CPULL/Retro-Game-Engine/wiki/Sprites#srot))
 set sprite rotation
-## STint
+## STint (see [Sprite](https://github.com/CPULL/Retro-Game-Engine/wiki/Sprites#stint))
 Colorize the sprite
-## SScale
+## SScale (see [Sprite](https://github.com/CPULL/Retro-Game-Engine/wiki/Sprites#sscale))
 Scale the sprite
 ## return
 ## increment and decrement
