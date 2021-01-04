@@ -27,7 +27,7 @@ Writes the parameter `txt` on the screen at position `(x, y)` with the specified
 
 
 ## Sprite
-defines a sprite
+defines a sprite (see [Sprite](https://github.com/CPULL/Retro-Game-Engine/wiki/Sprites#sprite))
 ## Spen
 enable/disable sprites
 ## SPos
