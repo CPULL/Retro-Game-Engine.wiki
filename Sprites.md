@@ -6,20 +6,27 @@ It can be rendered at any layer of the screen but before the background.
 Sprites size is between 8 and 32 pixels wide and 8 and 32 pixels tall.\
 Sprites can use the full colors, including alpha. (256 actual colors.)
 
-Sprite
+## Sprite
 defines a sprite
 
-Spen
+## Spen
 enable/disable sprites
 
-SPos
+## SPos
 set sprite position
 
-SRot
+## SRot
 set sprite rotation
 
-STint
+## STint
 Colorize the sprite
 
-SScale
+## SScale
 Scale the sprite
+
+## Destroy
+
+
+### Defining sprites from Rom
+
+### Editing sprites with Development tool
