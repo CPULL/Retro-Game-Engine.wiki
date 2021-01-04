@@ -28,16 +28,16 @@ Writes the parameter `txt` on the screen at position `(x, y)` with the specified
 
 ## Sprite
 defines a sprite (see [Sprite](https://github.com/CPULL/Retro-Game-Engine/wiki/Sprites#sprite))
-## Spen (see [Sprite](https://github.com/CPULL/Retro-Game-Engine/wiki/Sprites#spen))
-enable/disable sprites
-## SPos (see [Sprite](https://github.com/CPULL/Retro-Game-Engine/wiki/Sprites#spos))
-set sprite position
-## SRot (see [Sprite](https://github.com/CPULL/Retro-Game-Engine/wiki/Sprites#srot))
-set sprite rotation
-## STint (see [Sprite](https://github.com/CPULL/Retro-Game-Engine/wiki/Sprites#stint))
-Colorize the sprite
-## SScale (see [Sprite](https://github.com/CPULL/Retro-Game-Engine/wiki/Sprites#sscale))
-Scale the sprite
+## Spen
+enable/disable sprites (see [Sprite](https://github.com/CPULL/Retro-Game-Engine/wiki/Sprites#spen))
+## SPos
+set sprite position (see [Sprite](https://github.com/CPULL/Retro-Game-Engine/wiki/Sprites#spos))
+## SRot
+set sprite rotation (see [Sprite](https://github.com/CPULL/Retro-Game-Engine/wiki/Sprites#srot))
+## STint
+Colorize the sprite (see [Sprite](https://github.com/CPULL/Retro-Game-Engine/wiki/Sprites#stint))
+## SScale
+Scale the sprite (see [Sprite](https://github.com/CPULL/Retro-Game-Engine/wiki/Sprites#sscale))
 ## return
 ## increment and decrement
 ## wait
