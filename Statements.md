@@ -27,9 +27,17 @@ Writes the parameter `txt` on the screen at position `(x, y)` with the specified
 
 
 ## Sprite
+defines a sprite
 ## Spen
+enable/disable sprites
 ## SPos
+set sprite position
 ## SRot
+set sprite rotation
+## STint
+Colorize the sprite
+## SScale
+Scale the sprite
 ## return
 ## increment and decrement
 ## wait
