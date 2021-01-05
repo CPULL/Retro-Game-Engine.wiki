@@ -70,10 +70,20 @@ Only the colors component of the tint are preserved in the sprite original color
 `stint` _\<number\>_ `,` _\<color\>_
 
 ## SScale
-Scale the sprite
+Scale the sprite up to 8 times in the two directions.\
+`sscale` _\<number\>_ `,` _\<scalex\>_ `,` _\<scaley\>_
+
+The values for the scale can be between 1 and 8.
 
 ## Destroy
+When you define a sprite with the `sprite` command, a texture will be allocated from the sprite and filled with the memory you specified.\
+Because they are not real hardware sprites, if you change the memory behind the sprite will not change.\
+To update the sprite definition, you need to `destroy` the previous allocated texture.
 
+`destroy` _\<memory address\>_\
+Will free again the sprite texture to be re-processed by a new `sprite` command.
+
+**Warning** This does nothing if the memory is from Rom. Only Ram memory can be changed and the sprite may need to be re-created.
 
 ### Defining sprites from Rom
 
