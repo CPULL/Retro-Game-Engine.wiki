@@ -48,6 +48,22 @@ The parameter `rotation` is an integer number with values between 0 and 3 includ
 
 
 
+
+| Rotation | Flip | Sprite |
+| --- | --- | --- |
+|     0    |   N  |    ![U](https://github.com/CPULL/Retro-Game-Engine/blob/main/Images%20for%20Wiki/SpriteRotation00.png)    |
+|     0    |   Y  |    ![UF](https://github.com/CPULL/Retro-Game-Engine/blob/main/Images%20for%20Wiki/SpriteRotation01.png)    |
+|     1    |   N  |    ![R](https://github.com/CPULL/Retro-Game-Engine/blob/main/Images%20for%20Wiki/SpriteRotation10.png)    |
+|     1    |   Y  |    ![RF](https://github.com/CPULL/Retro-Game-Engine/blob/main/Images%20for%20Wiki/SpriteRotation11.png)    |
+|     2    |   N  |    ![D](https://github.com/CPULL/Retro-Game-Engine/blob/main/Images%20for%20Wiki/SpriteRotation20.png)    |
+|     2    |   Y  |    ![DF](https://github.com/CPULL/Retro-Game-Engine/blob/main/Images%20for%20Wiki/SpriteRotation21.png)    |
+|     3    |   N  |    ![L](https://github.com/CPULL/Retro-Game-Engine/blob/main/Images%20for%20Wiki/SpriteRotation30.png)    |
+|     3    |   Y  |    ![LF](https://github.com/CPULL/Retro-Game-Engine/blob/main/Images%20for%20Wiki/SpriteRotation31.png)    |
+
+Original sprite is: ![Original](https://github.com/CPULL/Retro-Game-Engine/blob/main/Images%20for%20Wiki/SpriteRotation00.png)
+
+If the rotation number is below or above the range 0 - 3 the modulo of 4 will be used.
+
 ## STint
 Colorize the sprite
 
