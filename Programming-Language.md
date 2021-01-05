@@ -83,7 +83,7 @@ These are valid assignments:
 * [a + 512] = "string value"
 
 ## If 
-`if`s are used to control the execution.\
+`if` statements are used to control the execution.\
 the syntax is:\
 `if (`_\<expression\>_`) {` _\<code\>_ `}`\
 or\
@@ -93,6 +93,17 @@ or\
 ## if (expression)  { code } else { code }
 
 ## while (expression)  { code }
+
+The expression can be anything, if it evaluates to 0 then the `if` is not executed, if it evaluates to anything else it will execute.
+
+It is possible to use `else` statements:\n
+`if (value < 0) {
+ somecode1
+}
+else {
+ somecode2
+}
+`
 
 ## write
 `write(string, xpos, ypos, color)`
