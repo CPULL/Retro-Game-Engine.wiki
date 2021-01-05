@@ -3,7 +3,7 @@ The _native_ language for the **RGE** is a custom language similar to **C** with
 
 It is a simplified language, and it is executed in the main cycles of the engine (`Start` and `Update`)
 
-Language is **NOT** case-sensitive and can have only a single statement per line.
+Language is **NOT** case-sensitive and can have only a single statement per line (with exception of `if` and `else`.)
 
 There is no _end of statement_ symbol like C, C++, C#, Java, etc.
 
@@ -21,10 +21,12 @@ C-style single line and multi-line comments are supported:\
 * float
 * string
 * `null`
+There is no specification of types in this language, it is like Javascript.\
+The values are typed and the type is derived from the operations.\
+It is possible to [_cast_](https://github.com/CPULL/Retro-Game-Engine/wiki/Programming-Language#casting) some values to some other types.
 
 ## Variables
-Any sequence of letters and numbers up to 16 characters. It has to start with a letter.
-
+Any sequence of letters and numbers up to 16 characters. It has to start with a letter.\
 A variable will hold a value and its type is automatic.
 
 ## Memory
@@ -48,12 +50,14 @@ The final type is calculated by the operations. E.g. adding two `int` will produ
 Supported operators are:
 * **+** add
 * **-** subtract
-* * multiply
+* \* multiply
 * **/** divide
 * **%** modulo
 * **&** and
 * **|** or
 * **^** xor
+* **<<** left shift
+* **>>** right shift
 
 ## Casting
 An expression can be casted to a different native format by adding the `_i`, `_b`, `_f`, `_s` statements just after the expression.
@@ -68,8 +72,23 @@ Cast will always work, no errors or exceptions will be raised.
 * `_s` cast expression to string
 
 ## Assignments
+You can assign values (result of expressions) to variables and directly to memory (Ram).\
+The syntax is: _\<destination\>_ `=` _\<value\>_
 
-## if (expression)  { code }
+These are valid assignments:
+* a = 0
+* b = 5 + 3 * 1.5
+* c = a + ", " + b
+* [256] = 0
+* [a + 512] = "string value"
+
+## If 
+`if`s are used to control the execution.\
+the syntax is:\
+`if (`_\<expression\>_`) {` _\<code\>_ `}`\
+or\
+`if (`_\<expression\>_`)` _\<single line\>_
+
 
 ## if (expression)  { code } else { code }
 
