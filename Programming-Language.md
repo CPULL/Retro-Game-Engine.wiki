@@ -17,10 +17,11 @@ C-style single line and multi-line comments are supported:\
 `line comment */`
 
 ### Native values
-* int
-* float
-* string
+* `int`
+* `float`
+* `string`
 * `null`
+
 There is no specification of types in this language, it is like Javascript.\
 The values are typed and the type is derived from the operations.\
 It is possible to [_cast_](https://github.com/CPULL/Retro-Game-Engine/wiki/Programming-Language#casting) some values to some other types.
@@ -119,7 +120,14 @@ else
 
 
 ## While
-while (expression)  { code }
+The `while` statement is used to execute a block of code when and until the expression is true.\
+```
+while (expression)  { 
+ code 
+}
+```
+The block is executed if the `expression` is not zero, after the code is evaluated the expression is evaluated again and eventually the code is executed again.\
+There is a hard limit on the VM that stops the cycles that have more than a thousand (1000) iterations.
 
 ## For
 
@@ -127,5 +135,6 @@ while (expression)  { code }
 ## write
 `write(string, xpos, ypos, color)`
 `write(string, xpos, ypos, color, backgroundColor)`
-Write is used to write some text on the screen. Only a small subset of ASCII characters are supported.
-If the background color is not specified, only foreground pixels will be rendered.
+Write is used to write some text on the screen. Only a small subset of ASCII characters are supported.\
+If the background color is not specified, only foreground pixels will be rendered.\
+**this may change in future, with font sizes and custom fonts***
