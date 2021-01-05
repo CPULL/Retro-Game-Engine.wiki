@@ -35,7 +35,17 @@ The top-left of the sprite will be in the specified position.
 The `enable` parameter is optional, and - if specified - it is used to enable or disable the sprite (0 disable, not zero enable.)
 
 ## SRot
-Sets the sprite rotation.\
+Sets the sprite rotation and flipping.\
+The rotation is only at multiples of 90 degrees:
+`srot` _\<rotation\>_ `,` _\<flip\>_`
+The parameter `rotation` is an integer number with values between 0 and 3 included.
+* 0 = up
+* 1 = right
+* 2 = down
+* 3 = left
+
+`flip` is considered a boolean expression, if it is not zero, the sprite is flipped.
+
 
 
 ## STint
