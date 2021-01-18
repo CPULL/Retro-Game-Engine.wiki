@@ -10,3 +10,6 @@ keyb as fire2 -> key o\
 keyc as fire3 -> key p
 
 keye as Escape -> key escape
+
+keyx is horizontal movement (including controllers), it can be -1, 0, and 1
+keyy is vertical movement (including controllers), it can be -1, 0, and 1 (warning, -1 is down and 1 is up)
