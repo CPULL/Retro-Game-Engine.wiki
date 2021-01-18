@@ -43,6 +43,10 @@ Scale the sprite (see [Sprite](https://github.com/CPULL/Retro-Game-Engine/wiki/S
 ## wait
 ## destroy (texture)
 ## Screen
+## GetP
+not really a statement but an expression that returns the color of the specified pixel
+## SetP
+set the pixel with the specified color
 ## Line
 ## Box
 ## Circle
