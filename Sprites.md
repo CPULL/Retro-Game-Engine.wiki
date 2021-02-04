@@ -3,22 +3,26 @@ RGE hardware handles 16 sprites.
 A sprite is a rectangular image that is independent of the bitmap and the tiles.\
 It can be rendered at any layer of the screen but before the background.
 
-Sprites size is between 8 and 32 pixels wide and 8 and 32 pixels tall.\
+Sprites size is between 8 and 64 pixels wide and 8 and 64 pixels tall.\
 Sprites can use the full colors, including alpha. (256 actual colors.)
 
 ## Sprite
 Defines a sprite.\
-`sprite ` _\<number\>_ `,` _\<width\>_ `,` _\<height\>_ `,` _\<memory address\>_\
-This will define the sprite with the specified number with the given width and height, using the memory at the specified location (ram or rom.)
+`Sprite`(_\<number\>_, _\<width\>_, _\<height\>_, _\<memory address\>_ _[, \<filterOnOff\>]_)\
+This will define the sprite with the specified number with the given width and height, using the memory at the specified location (ram or rom.)\
+If `filterOnOff` evaluates to 0 no filter will be used, if it evaluated to anything than 0 then a bilinear filter will be used.
+
+`Sprite`(_\<number\>_, _\<width\>_, _\<height\>_, _\<memory address\>_ _[, \<filterOnOff\>]_)\
+This will define the sprite, using the memory at the specified location (ram or rom.)
+The first two bytes of the memory should contain the width and height for the sprite, then the actual color data will start just after.\
+If `filterOnOff` evaluates to 0 no filter will be used, if it evaluated to anything than 0 then a bilinear filter will be used.
+
 
 The sprite number can be between 0 and 15 (included.)\
 The size (vertical or horizontal) has to be between 8 and 32 pixels.\
 The memory is one byte per pixel, from top left to bottom right, one line at time.\
 The byte value is the color value (see [Colors](https://github.com/CPULL/Retro-Game-Engine/wiki/Colors/) for more info) and the alpha is used in this case.
 
-It is also possible to specify the sprite with width and height defined in the memory:\
-`sprite ` _\<number\>_ `,` _\<memory address\>_\
-In this way, the first two bytes of the memory will specify the width and the height respectively, then the actual color data will start just after.
 
 ## Spen
 You can enable and disable sprites using the `Spen` command.\n
