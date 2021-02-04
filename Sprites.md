@@ -10,12 +10,12 @@ Sprites can use the full colors, including alpha. (256 actual colors.)
 Defines a sprite.\
 `Sprite`(_\<number\>_, _\<width\>_, _\<height\>_, _\<memory address\>_ _[, \<filterOnOff\>]_)\
 This will define the sprite with the specified number with the given width and height, using the memory at the specified location (ram or rom.)\
-If `filterOnOff` evaluates to 0 no filter will be used, if it evaluated to anything than 0 then a bilinear filter will be used.
+If _filterOnOff_ evaluates to 0 no filter will be used, if it evaluated to anything than 0 then a bilinear filter will be used.
 
 `Sprite`(_\<number\>_, _\<width\>_, _\<height\>_, _\<memory address\>_ _[, \<filterOnOff\>]_)\
 This will define the sprite, using the memory at the specified location (ram or rom.)
 The first two bytes of the memory should contain the width and height for the sprite, then the actual color data will start just after.\
-If `filterOnOff` evaluates to 0 no filter will be used, if it evaluated to anything than 0 then a bilinear filter will be used.
+If _filterOnOff_ evaluates to 0 no filter will be used, if it evaluated to anything than 0 then a bilinear filter will be used.
 
 
 The sprite number can be between 0 and 15 (included.)\
@@ -24,24 +24,24 @@ The memory is one byte per pixel, from top left to bottom right, one line at tim
 The byte value is the color value (see [Colors](https://github.com/CPULL/Retro-Game-Engine/wiki/Colors/) for more info) and the alpha is used in this case.
 
 
-## Spen
-You can enable and disable sprites using the `Spen` command.\n
-`spen` _\<number\>_ `,` _\<expression\>_\
+## Spen - Sprite Enable
+You can enable and disable sprites using the `SPen` command.\n
+`SPen`(_\<number\>_, _\<expression\>_)\
 If the expression is 0 the sprite will be disabled, if it is not zero then it will be enabled.
 
-## SPos
-The `spos` statement will set the sprite position.\
-`spos` _\<number\>_ `,` _\<x\>_ `,` _\<y\>_ [`,` _\<enable\>_]\
+## SPos - Sprite Position
+`SPos`(_\<number\>_, _\<x\>_, _\<y\>_ _[, \<enable\>]_)\
+The `SPos` statement will set the sprite position.\
 The sprite will be positioned in the specified `x` and `y` coordinated. (Top-left of the screen is 0,0)\
-It is possible to position sprites outside the screen, `spos 0, -10, 12` is a valid position.\
+It is possible to position sprites outside the screen, `spos(0, -10, 12)` is a valid position.\
 The top-left of the sprite will be in the specified position.
 
 The `enable` parameter is optional, and - if specified - it is used to enable or disable the sprite (0 disable, not zero enable.)
 
-## SRot
+## SRot - Sprite Rotate and Flip
 Sets the sprite rotation and flipping.\
 The rotation is only at multiples of 90 degrees:
-`srot` _\<rotation\>_ `,` _\<flip\>_`
+`SRot`(_\<number\>_, _\<rotation\>_, _\<flip\>_)\
 The parameter `rotation` is an integer number with values between 0 and 3 included.
 * 0 = up
 * 1 = right
@@ -64,28 +64,34 @@ Original sprite is: ![Original](https://github.com/CPULL/Retro-Game-Engine/blob/
 
 If the rotation number is below or above the range 0 - 3 the modulo of 4 will be used.
 
-## STint
+## STint - Sprite Color Tint
+`STint`(_\<number\>_, _\<color\>_)\
 Filter the colors of the sprite. Warning, it is like Unity colors applied to sprites, it is not "colorizing" it is "filtering by color".\
 If you have a sprite that is all white and you Tint it with blue, the result will be blue.\
 If the sprite is red and you filter with blue, the result is black.
 
 Only the colors component of the tint are preserved in the sprite original colors.
 
-`stint` _\<number\>_ `,` _\<color\>_
-
-## SScale
+## SScale - Sprite Scale
 Scale the sprite up to 8 times in the two directions.\
-`sscale` _\<number\>_ `,` _\<scalex\>_ `,` _\<scaley\>_
+`SScale`(_\<number\>_, _\<scalex\>_, _\<scaley\>_)\
 
 The values for the scale can be between 1 and 8.
+
+## SPri - Sprite Priority
+Defines the priority of the spite. Lower numbers mean the sprite will be in front of tiles and other sprites with higher number.
+`SPri`(_\<number\>_, _\<order\>_)\
+
+The values for the order can be from -1 (in front of everything) up to 12 that is beyond everything. Check the section [link]
+
 
 ## Destroy
 When you define a sprite with the `sprite` command, a texture will be allocated from the sprite and filled with the memory you specified.\
 Because they are not real hardware sprites, if you change the memory behind the sprite will not change.\
 To update the sprite definition, you need to `destroy` the previous allocated texture.
 
-`destroy` _\<memory address\>_\
-Will free again the sprite texture to be re-processed by a new `sprite` command.
+`Destroy`(_\<memory address\>_)\
+Will free again the sprite texture to be re-processed by a new `Sprite` command.
 
 **Warning** This does nothing if the memory is from Rom. Only Ram memory can be changed and the sprite may need to be re-created.
 
